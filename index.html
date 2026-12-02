@@ -12,9 +12,9 @@
 <meta property="og:site_name" content="GitHub 热门推送">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:image" content="https://yangfanwudi.github.io/github-daily-site/assets/og-cover.jpg">
+<meta property="og:image" content="https://github.vocabfan.online/assets/og-cover.jpg">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://yangfanwudi.github.io/github-daily-site/assets/og-cover.jpg">
+<meta name="twitter:image" content="https://github.vocabfan.online/assets/og-cover.jpg">
 <meta name="twitter:title" content="GitHub 热门推送 · 每日自动 Trending 早报工具">
 <meta name="twitter:description" content="Python 定时抓取 GitHub 趋势新仓库，过滤评分精选 Top 12，自动生成中文摘要日报，一键安装 Windows 计划任务。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%230d1117'/%3E%3Cpath%20d='M6%2022l7-7%204.5%204.5L25%2012'%20stroke='%2358a6ff'%20stroke-width='3'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3Cpath%20d='M19%2012h6v6'%20stroke='%233fb950'%20stroke-width='3'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -28,7 +28,7 @@
     --border2: #2e3947;
     --text: #e6edf3;
     --muted: #93a1b0;
-    --dim: #6e7b8a;
+    --dim: #838f9d;
     --accent: #58a6ff;
     --green: #3fb950;
     --orange: #f0883e;
@@ -128,7 +128,7 @@
   }
   .btn svg { flex: none; }
   .btn-primary {
-    background: linear-gradient(135deg, #2f7cf6, #58a6ff); color: #fff;
+    background: linear-gradient(135deg, #245fe0, #2b6be8); color: #fff; /* 两端白字对比 5.54/4.80 ≥4.5:1 */
     box-shadow: 0 10px 28px rgba(66,140,255,.28);
   }
   .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(66,140,255,.38); }
@@ -308,9 +308,9 @@
   }
 
   .repo-detail { margin: 20px 22px 6px; padding: 20px 22px; background: var(--card2); border: 1px solid var(--border); border-radius: 13px; }
-  .repo-detail h4 { font-family: var(--mono); font-size: 15px; font-weight: 700; }
-  .repo-detail h4 a { color: var(--accent); text-decoration: none; }
-  .repo-detail h4 a:hover { text-decoration: underline; }
+  .repo-detail h3 { font-family: var(--mono); font-size: 15px; font-weight: 700; }
+  .repo-detail h3 a { color: var(--accent); text-decoration: none; }
+  .repo-detail h3 a:hover { text-decoration: underline; }
   .detail-meta { color: var(--dim); font-size: 12.5px; margin-top: 6px; font-family: var(--mono); }
   .detail-desc { color: var(--muted); font-size: 13.5px; margin-top: 12px; }
   .detail-hl {
@@ -378,6 +378,7 @@
   @media (max-width: 1020px) {
     .feature-grid { grid-template-columns: repeat(2, 1fr); }
     .hero-wrap { grid-template-columns: 1fr; gap: 40px; }
+    .hero-wrap > * { min-width: 0; } /* 单列时允许收缩，防 mini-report 的 nowrap 内容把轨道撑出视口 */
     .mini-report { max-width: 560px; }
   }
   @media (max-width: 920px) {
@@ -404,8 +405,8 @@
     *, *::before, *::after { transition: none !important; animation: none !important; }
   }
 </style>
-  <link rel="canonical" href="https://yangfanwudi.github.io/github-daily-site/">
-  <meta property="og:url" content="https://yangfanwudi.github.io/github-daily-site/">
+  <link rel="canonical" href="https://github.vocabfan.online/">
+  <meta property="og:url" content="https://github.vocabfan.online/">
 </head>
 <body>
 
@@ -898,7 +899,7 @@
                 </tr>
                 <tr>
                   <td class="rank">4</td>
-                  <td class="repo-name"><a href="https://github.com/QuickButlerPace65/AnythingLLM-Desktop" target="_blank" rel="noopener">QuickButlerPace65/AnythingLLM-Desktop</a><span class="new-badge">🆕 新上榜</span></td>
+                  <td class="repo-name">QuickButlerPace65/AnythingLLM-Desktop<span class="new-badge">🆕 新上榜</span></td>
                   <td class="stars-cell">37</td>
                   <td class="fork-cell">12</td>
                   <td class="lang-cell"><i style="background:#8b949e"></i>未知</td>
@@ -928,7 +929,7 @@
           </div>
 
           <div class="repo-detail">
-            <h4><a href="https://github.com/MemTensor/MemT-1.0" target="_blank" rel="noopener">MemTensor/MemT-1.0</a></h4>
+            <h3><a href="https://github.com/MemTensor/MemT-1.0" target="_blank" rel="noopener">MemTensor/MemT-1.0</a></h3>
             <div class="detail-meta">创建时间: 2026-10-19 ｜ 语言: Python ｜ Star: 382 ｜ Fork: 17 ｜ 热度分: 145.9</div>
             <p class="detail-desc">描述: MemT-1.0 的官方存储库</p>
             <p class="detail-hl"><strong>一句话亮点</strong>：MemT-1.0：扩展和应用。研究记忆……</p>
@@ -951,8 +952,8 @@
         </div>
       </div>
       <p class="sample-note">
-        <span data-lang="zh">样例仅节选榜单前 6 名与 1 张详情卡；完整报告含 Top 12 全部条目，HTML 版为暗黑卡片风单文件。</span>
-        <span data-lang="en">This excerpt shows only the top 6 rows and one detail card; the full report covers all Top 12 entries as a dark-themed single-file HTML.</span>
+        <span data-lang="zh">样例仅节选榜单前 6 名与 1 张详情卡；完整报告含 Top 12 全部条目，HTML 版为暗黑卡片风单文件。第 4 名的仓库在报告生成后已被作者删除，数据保留原文、不再挂链接。</span>
+        <span data-lang="en">This excerpt shows only the top 6 rows and one detail card; the full report covers all Top 12 entries as a dark-themed single-file HTML. Row 4's repo was deleted by its owner after the report was generated — the data is kept verbatim, without a link.</span>
       </p>
     </div>
   </section>
@@ -1029,15 +1030,15 @@
   </div>
   <style>
     .xfl{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 1rem;margin:.8rem 0 0;padding:0;font-size:.85rem;line-height:1.7}
-    .xfl a{color:inherit;opacity:.78;text-decoration:none;border-bottom:1px solid currentColor}
+    .xfl a{color:inherit;opacity:.78;text-decoration:none;border-bottom:1px solid currentColor;padding:.25rem .4rem}/* 触控目标 ≥24px */
     .xfl a:hover,.xfl a:focus-visible{opacity:1}
     @media(max-width:420px){.xfl{font-size:.78rem;gap:.3rem .8rem}}
   </style>
   <nav class="xfl" aria-label="关于与更多作品 / About and more">
     <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a>
     <a href="privacy.html"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
-    <a href="https://yangfanwudi.github.io/"><span data-lang="zh">全部作品</span><span data-lang="en">All projects</span></a>
-    <a href="https://yangfanwudi.github.io/model-inspector-site/"><span data-lang="zh">在线 3D 模型检视器</span><span data-lang="en">browser 3D model viewer</span></a>
+    <a href="https://hub.vocabfan.online/"><span data-lang="zh">全部作品</span><span data-lang="en">All projects</span></a>
+    <a href="https://model.vocabfan.online/"><span data-lang="zh">在线 3D 模型检视器</span><span data-lang="en">browser 3D model viewer</span></a>
   </nav>
 </footer>
 
@@ -1058,7 +1059,7 @@
       root.setAttribute("data-lang", lang);
       root.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
       if (label) { label.textContent = lang === "zh" ? "English" : "中文"; }
-      if (btn) { btn.setAttribute("aria-label", lang === "zh" ? "Switch to English" : "切换到中文"); }
+      if (btn) { btn.setAttribute("aria-label", lang === "zh" ? "Switch to English" : "切换到中文 · 中文"); }
       try { localStorage.setItem("ghd-lang", lang); } catch (e) { /* 隐私模式等场景下静默跳过 */ }
     }
 

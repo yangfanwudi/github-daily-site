@@ -17,7 +17,7 @@
       --border2: #2e3947;
       --text: #e6edf3;
       --muted: #93a1b0;
-      --dim: #6e7b8a;
+      --dim: #838f9d;
       --accent: #58a6ff;
       --green: #3fb950;
       --mono: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, "Courier New", monospace;
@@ -143,8 +143,24 @@
       .page-head h1 { font-size: 1.5rem; }
       .card { padding: 18px 16px; }
     }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
   </style>
-  <link rel="canonical" href="https://yangfanwudi.github.io/github-daily-site/feedback.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GitHub 热门推送">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="反馈 · GitHub 热门推送">
+  <meta property="og:description" content="GitHub 热门推送反馈页：通过邮箱或 GitHub Issues 向作者提交问题与建议。Feedback page for the GitHub Trending Daily site.">
+  <meta property="og:url" content="https://github.vocabfan.online/feedback.html">
+  <meta property="og:image" content="https://github.vocabfan.online/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="反馈 · GitHub 热门推送">
+  <meta name="twitter:description" content="GitHub 热门推送反馈页：通过邮箱或 GitHub Issues 向作者提交问题与建议。">
+  <meta name="twitter:image" content="https://github.vocabfan.online/assets/og-cover.jpg">
+  <link rel="canonical" href="https://github.vocabfan.online/feedback.html">
 </head>
 <body>
   <div class="wrap">
@@ -158,6 +174,7 @@
       </div>
     </div>
 
+    <main>
     <header class="page-head">
       <h1><span data-lang="zh">反馈与建议</span><span data-lang="en">Feedback &amp; Suggestions</span></h1>
       <p>
@@ -260,6 +277,8 @@
       </p>
     </section>
 
+    </main>
+
     <footer class="page-foot">
       <p style="margin:0 0 6px">
         <span data-lang="zh">GitHub 热门推送 · 每日自动 Trending 早报工具</span>
@@ -268,15 +287,15 @@
       <p style="margin:0"><a href="index.html">© <span id="year">2026</span> <span data-lang="zh">GitHub 热门推送</span><span data-lang="en">GitHub Trending Daily</span></a></p>
       <style>
     .xfl{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 1rem;margin:.8rem 0 0;padding:0;font-size:.85rem;line-height:1.7}
-    .xfl a{color:inherit;opacity:.78;text-decoration:none;border-bottom:1px solid currentColor}
+    .xfl a{color:inherit;opacity:.9;text-decoration:none;border-bottom:1px solid currentColor;padding:.25rem .4rem}/* 触控目标 ≥24px；opacity .9 保证与新 --dim 混合后仍 ≥4.5:1 */
     .xfl a:hover,.xfl a:focus-visible{opacity:1}
     @media(max-width:420px){.xfl{font-size:.78rem;gap:.3rem .8rem}}
   </style>
   <nav class="xfl" aria-label="关于与更多作品 / About and more">
     <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a>
     <a href="privacy.html"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
-    <a href="https://yangfanwudi.github.io/"><span data-lang="zh">全部作品</span><span data-lang="en">All projects</span></a>
-    <a href="https://yangfanwudi.github.io/model-inspector-site/"><span data-lang="zh">在线 3D 模型检视器</span><span data-lang="en">browser 3D model viewer</span></a>
+    <a href="https://hub.vocabfan.online/"><span data-lang="zh">全部作品</span><span data-lang="en">All projects</span></a>
+    <a href="https://model.vocabfan.online/"><span data-lang="zh">在线 3D 模型检视器</span><span data-lang="en">browser 3D model viewer</span></a>
   </nav>
 </footer>
   </div>
